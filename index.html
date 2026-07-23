@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Night of Gala Audacity</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;0,700;1,400&family=Hanken+Grotesk:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- 1. Loader -->
+  <div id="loader">
+    <div class="loader-brand">A NIGHT OF GALA AUDACITY</div>
+    <div id="loader-bar-wrap">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- 2. Fixed header -->
+  <header class="site-header">
+    <nav>
+      <div class="logo">
+        <img src="design-system/WhatsApp Image 2026-06-21 at 11.33.03 (1).jpeg" alt="Champion's Elite Logo">
+      </div>
+      <div class="nav-links">
+        <a href="https://la-recre-germany.afro-meet.com/de/events/gala-audacity-fuerth-singuila-blanche-bailly-08-august-2026/checkout"
+          class="cta-button secondary">SIGN IN</a>
+        <a href="https://la-recre-germany.afro-meet.com/de/events/gala-audacity-fuerth-singuila-blanche-bailly-08-august-2026/checkout"
+          class="cta-button primary">REGISTER</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. Hero Standalone -->
+  <section class="hero-standalone">
+    <div class="hero-content">
+      <span class="section-label">✨ UNE NUIT D’EXCEPTION VOUS ATTEND… ✨</span>
+      <h1 class="hero-heading">
+        GALA <span>AUDACITY</span>
+      </h1>
+      <p class="hero-tagline">Le rendez-vous le plus glamour de l’année approche ! 🥂</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL TO ENTER</span>
+      <div class="arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- 4. Canvas -->
+  <div class="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- 5. Dark Overlay -->
+  <div id="dark-overlay"></div>
+
+  <!-- 6. Marquee -->
+  <div class="marquee-wrap" data-scroll-speed="-20">
+    <div class="marquee-text">AUDACITY MEETS ELEGANCE &bull; PRESTIGE &bull; GLAMOUR &bull; </div>
+  </div>
+
+  <!-- 7. Scroll Container -->
+  <div id="scroll-container">
+
+    <section class="scroll-section section-content align-left" data-enter="0" data-leave="15"
+      data-animation="slide-left">
+      <div class="section-inner card-surface-light">
+        <span class="section-label">001 / LE GRAND SPECTACLE</span>
+        <h2 class="section-heading">L'ÉLÉGANCE À L'ÉTAT PUR</h2>
+        <p class="section-body">A Night of GALA AUDACITY vous ouvre ses portes pour une soirée placée sous le signe de
+          l’élégance, du prestige et du grand spectacle. Préparez vos plus belles tenues… l’histoire va s’écrire cette
+          nuit-là. ✨</p>
+      </div>
+    </section>
+
+    <section class="scroll-section section-content align-right" data-enter="20" data-leave="35"
+      data-animation="slide-right">
+      <div class="section-inner card-surface-light">
+        <span class="section-label chip-live">ARTISTE INVITÉ</span>
+        <h2 class="section-heading"
+          style="font-size: clamp(3rem, 6vw, 5rem); background: linear-gradient(45deg, var(--gold-bronze), var(--gold-primary), #d4af37); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; line-height: 1.1;">
+          SINGUILA</h2>
+        <div class="event-image-wrap mt-4"
+          style="border-radius: 12px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: 0 15px 40px rgba(0,0,0,0.3);">
+          <img src="image.png" alt="Singuila" class="event-image"
+            style="width: 100%; height: auto; display: block; filter: contrast(1.05) brightness(1.05);">
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section section-content align-left" data-enter="40" data-leave="55"
+      data-animation="slide-left">
+      <div class="section-inner card-surface-light">
+        <span class="section-label chip-live" style="background: var(--surface-dark);">ARTISTE INVITÉE</span>
+        <h2 class="section-heading"
+          style="font-size: clamp(2.5rem, 5vw, 4.5rem); background: linear-gradient(45deg, var(--gold-bronze), var(--gold-primary), #d4af37); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 1rem; line-height: 1.1;">
+          BLANCHE BAILEY</h2>
+        <div class="event-image-wrap mt-4"
+          style="border-radius: 12px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: 0 15px 40px rgba(0,0,0,0.3); height: 320px;">
+          <img src="image copy 2.png" alt="Blanche Bailey" class="event-image"
+            style="width: 100%; height: 100%; object-fit: cover; object-position: center 10%; display: block; filter: contrast(1.05) brightness(1.05);">
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section section-stats align-right" data-enter="60" data-leave="75"
+      data-animation="slide-right">
+      <div class="section-inner card-surface-dark">
+        <span class="section-label">003 / INFOS CLÉS</span>
+        <h2 class="section-heading prize-display" style="font-size: clamp(4rem, 6vw, 8rem);">
+          8 <span class="stat-month" style="font-size: 0.6em; color: var(--text-on-dark);">AOÛT</span>
+        </h2>
+        <p class="section-body"
+          style="font-size: 1.4rem; letter-spacing: 2px; color: var(--gold-primary); margin-top: -1rem; margin-bottom: 2rem; font-weight: 600; text-transform: uppercase;">
+          À PARTIR DE 20H <br>
+          <span style="font-size: 0.85em; color: var(--gold-bronze); display: inline-block; margin-top: 0.5rem;">📍
+            Fürth — Hans-Vogel-Straße 113</span>
+        </p>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-text"
+              style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); color: var(--gold-primary);">40€</span>
+            <span class="stat-label">PRÉVENTE</span>
+          </div>
+          <div class="stat">
+            <span class="stat-text"
+              style="font-family: var(--font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); color: var(--gold-primary);">50€</span>
+            <span class="stat-label">SUR PLACE</span>
+          </div>
+          <div class="stat">
+            <span class="stat-text"
+              style="font-family: var(--font-display); font-size: clamp(1.5rem, 2vw, 2rem); line-height: 1.2; color: var(--gold-primary); display: flex; align-items: center; justify-content: center; height: 100%;">AUDACITY
+              MEETS ELEGANCE</span>
+            <span class="stat-label">DRESS CODE</span>
+          </div>
+        </div>
+        <div class="input-group" style="margin-top: 2.5rem;">
+          <a href="https://la-recre-germany.afro-meet.com/de/events/gala-audacity-fuerth-singuila-blanche-bailly-08-august-2026/checkout"
+            class="cta-button primary"
+            style="width: 100%; text-align: center; display: block; text-decoration: none;">RÉSERVER MA PLACE</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-section section-content align-split" data-enter="80" data-leave="99"
+      data-animation="split-screen" data-persist="true">
+      <div class="split-layout">
+        <!-- Left Side (Card) -->
+        <div class="split-left card-surface-dark">
+          <h2 class="section-heading">PRÊT POUR L'EXCEPTION ?</h2>
+          <p class="section-body">Les places sont limitées. Ne manquez pas l'événement le plus glamour de l'année.</p>
+          <a href="https://la-recre-germany.afro-meet.com/de/events/gala-audacity-fuerth-singuila-blanche-bailly-08-august-2026/checkout"
+            class="cta-button primary mt-4">ACHETER MON TICKET</a>
+        </div>
+        <!-- Right Side (Image) -->
+        <div class="split-right event-image-wrap"
+          style="border-radius: 12px; overflow: hidden; border: 1px solid var(--border-gold); box-shadow: 0 20px 50px rgba(0,0,0,0.5); height: 100%; min-height: 400px;">
+          <img src="image copy 3.png" alt="Prêt pour l'exception" class="event-image"
+            style="width: 100%; height: 100%; object-fit: cover; filter: contrast(1.05) brightness(1.05); display: block;">
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Static End Section (Sponsors & Footer) -->
+  <div class="static-end-section">
+    <!-- Sponsors Marquee -->
+    <section class="sponsors-section">
+      <h3 class="sponsors-title">NOS PARTENAIRES D'EXCEPTION</h3>
+      <div class="sponsors-track">
+        <div class="sponsor-group">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09.jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(1).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(2).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(3).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10.jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(1).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(2).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(3).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(4).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(5).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(6).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+        </div>
+        <div class="sponsor-group">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09.jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(1).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(2).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.09%20(3).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10.jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(1).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(2).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(3).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(4).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(5).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+          <img src="sponsors_recree/WhatsApp%20Image%202026-06-22%20at%2010.14.10%20(6).jpeg" alt="Sponsor"
+            class="sponsor-logo">
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="minimal-footer">
+      <div class="footer-content">
+        <div class="footer-left">
+          <p>&copy; 2026 La Récré Germany. Tous droits réservés.</p>
+        </div>
+        <div class="footer-center">
+          <div class="social-icons">
+            <a href="https://www.facebook.com/larecregermany/" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+            <a href="https://www.instagram.com/larecregermany/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+            <a href="https://www.tiktok.com/@larecreg" target="_blank" rel="noopener noreferrer">TIKTOK</a>
+          </div>
+        </div>
+        <div class="footer-right">
+          <a href="#">Mentions Légales</a>
+          <a href="#">Confidentialité</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
